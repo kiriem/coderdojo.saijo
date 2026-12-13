@@ -3,6 +3,21 @@
 # 新しい記事を追加する場合は、以下のフォーマットで先頭に追加してください。
 # category: notice (お知らせ) | report (レポート) | event (イベント)
 
+- id: "2026-11-15"
+  date: "2026-11-15"
+  category: report
+  title: 第9回 CoderDojo 西条を開催しました！
+  summary: 第9回 CoderDojo 西条を開催。前回に引き続きLEGOにチャレンジ！
+  content: |
+    第9回 CoderDojo 西条@広島大学 を開催しました！
+    前回に引き続き、今回もLEGOにチャレンジ。
+
+    <img src="data/images/20261213-010904-9c367f5c.jpg">
+
+    <img src="data/images/20261213-010919-0253b8cd.jpg">
+
+    次回は `2026年12月13日（日）10:00-12:00`です。ご参加お待ちしております！
+  externalLink: ""
 - id: "2026-10-25"
   date: "2026-10-25"
   category: report
