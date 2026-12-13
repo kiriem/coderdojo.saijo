@@ -3,9 +3,26 @@
 # 新しい記事を追加する場合は、以下のフォーマットで先頭に追加してください。
 # category: notice (お知らせ) | report (レポート) | event (イベント)
 
+- id: "2026-12-13-report"
+  date: "2026-12-13"
+  category: report
+  title: 第10回 CoderDojo 西条 を開催しました！
+  summary: ""
+  content: |+
+    第10回 CoderDojo 西条 @広島大学 を開催しました！
+    今回は5人のこどもたちが参加してくれました。
+
+    <img src="data/images/20261213-035035-6c84ba59.jpg">
+
+    <img src="data/images/20261213-035023-777e704b.jpg">
+
+    日本語で Python を記述できる作品をつくっている子や、インタラクティブな音ゲーをつくっている子など、いつも通り多種多様なプロジェクトに取り組んでいました。
+    次回は12月26日（土）の Special Presentation Day 2026 in Hiroshima でお会いしましょう！
+
+  externalLink: ""
 - id: "2026-12-13"
   date: "2026-12-13"
-  category: notice
+  category: event
   title: デジタル作品発表会 Special Presentation Day 2026 in Hiroshima を開催します
   summary: こどものためのプログラミング道場 CoderDojo 西条@広島大学が主催する、デジタル作品発表会 Special Presentation Day 2026 in Hiroshima を開催。2026年12月26日（土）13:00- @広島大学ミライクリエ
   content: |
